@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заповнюй та відправляй</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            color: #333;
+        }
+        h1 {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+        .subtitle {
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        fieldset {
+            border: 1px solid #ccc;
+            margin-bottom: 20px;
+            padding: 15px;
+            border-radius: 4px;
+        }
+        legend {
+            font-weight: bold;
+            padding: 0 10px;
+        }
+        .form-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        label {
+            width: 150px;
+            font-size: 14px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        textarea {
+            padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            width: 250px;
+        }
+        textarea {
+            width: 300px;
+            height: 100px;
+            resize: vertical;
+        }
+        button {
+            padding: 5px 15px;
+            cursor: pointer;
+            background-color: #f0f0f0;
+            border: 1px solid #aaa;
+            border-radius: 3px;
+        }
+        button:hover {
+            background-color: #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Заповнюй та відправляй 🚀</h1>
+    <p class="subtitle">і ми обов'язково зателефонуємо :)</p>
+
+    <form>
+        <fieldset>
+            <legend>Контактна інформація</legend>
+            <div class="form-group">
+                <label for="name">Ім'я</label>
+                <input type="text" id="name" placeholder="Дехто Деякий ІТ-хх">
+            </div>
+            <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" placeholder="...@mail.mail">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Персональна інформація</legend>
+            <div class="form-group">
+                <label for="birthplace">Місце народження</label>
+                <input type="text" id="birthplace">
+            </div>
+            <div class="form-group">
+                <label for="birthdate">Дата народження</label>
+                <input type="date" id="birthdate">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Освіта</legend>
+            <textarea id="education"></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Досвід роботи</legend>
+            <textarea id="experience"></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Особисті якості</legend>
+            <textarea id="qualities"></textarea>
+        </fieldset>
+
+        <button type="submit">Відправити</button>
+    </form>
+
+</body>
+</html>
